@@ -83,6 +83,8 @@ const adminController = {
       })
       .then(() => res.redirect('/admin/restaurants'))
       .catch(err => next(err))
-  }
+  },
+  patchUser: (req, res) => res.redirect('back'),
+  getUsers: (req, res, next) => res.redirect('back')
 }
 module.exports = adminController
